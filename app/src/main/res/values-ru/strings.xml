@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">MoonLanding</string>
+    <string name="altitude">ВЫСОТА: %.1f %s</string>
+    <string name="velocity">СКОРОСТЬ: %.2f %s ↓</string>
+    <string name="fuel">ТОПЛИВО: %.1f %s</string>
+    <string name="engine">🔥 ДВИГАТЕЛЬ</string>
+    <string name="start">СТАРТ</string>
+    <string name="new_flight">НОВЫЙ ПОЛЕТ</string>
+    <string name="demo">ПОКАЗАТЬ ЭТАЛОН</string>
+    <string name="meters">м</string>
+    <string name="meters_per_sec">м/с</string>
+    <string name="kg">кг</string>
+    <string name="seconds">с</string>
+    <string name="soft_landing">МЯГКАЯ ПОСАДКА! ОТЛИЧНО</string>
+    <string name="good_landing">ХОРОШАЯ ПОСАДКА. ЕСТЬ ПОВРЕЖДЕНИЯ</string>
+    <string name="hard_landing">ЖЕСТКАЯ ПОСАДКА. МОДУЛЬ СЕРЬЕЗНО ПОВРЕЖДЕН</string>
+    <string name="crash">АВАРИЯ! МОДУЛЬ РАЗБИЛСЯ</string>
+    <string name="start_altitude">Высота старта: %.0f %s</string>
+    <string name="start_velocity">Скорость старта: %.1f %s</string>
+    <string name="flight_time">Время полета: %.1f %s</string>
+    <string name="fuel_remaining">Остаток топлива: %.1f %s</string>
+    <string name="touchdown_velocity">Скорость касания: %.2f %s</string>
+    <string name="best_velocity">\nЛучшая скорость: %.2f %s</string>
+    <string name="choose_language">Выберите язык</string>
+    <string name="english">English</string>
+    <string name="russian">Русский</string>
+    <string name="landing_conditions_title">Условия посадки</string>
+    <string name="landing_conditions_text">Мягкая: \u2264 2 м/с\nХорошая: \u2264 5 м/с\nЖесткая: \u2264 10 м/с\nАвария: \u003e 10 м/с</string>
+    <string name="got_it">Понятно</string>
+    <string name="velocity_graph">ГРАФИК СКОРОСТИ</string>
+    <string name="reference_mode">ЭТАЛОННЫЙ РЕЖИМ</string>
+</resources>
